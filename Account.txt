@@ -1,0 +1,2 @@
+Account_name = "Ibrahim"
+Balance = 20
